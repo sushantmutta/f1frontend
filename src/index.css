@@ -1,0 +1,32 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Orbitron:wght@400;700;900&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+body {
+  @apply bg-ferrariBlack text-white font-sans antialiased;
+  background-image: url("https://www.transparenttextures.com/patterns/carbon-fibre.png");
+  /* background-blend-mode: overlay; */
+}
+
+h1, h2, h3, h4, h5, h6 {
+  @apply font-display tracking-wider uppercase;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-ferrariBlack;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-ferrariRed rounded-full;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  @apply bg-ferrariDarkRed;
+}
